@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['civilian', 'soldier']
+
+roboflow:
+  workspace: volkan-tuncer-0u781
+  project: soldier-civilian
+  version: 3
+  license: MIT
+  url: https://universe.roboflow.com/volkan-tuncer-0u781/soldier-civilian/dataset/3

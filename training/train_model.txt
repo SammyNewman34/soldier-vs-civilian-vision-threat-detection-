@@ -1,0 +1,1 @@
+yolo detect train data=data.yaml model=yolov8n.pt imgsz=320 epochs=75
